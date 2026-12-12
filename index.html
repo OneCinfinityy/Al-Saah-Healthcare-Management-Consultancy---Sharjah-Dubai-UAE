@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Local SEO Meta Tags -->
+    <title>AL SAAH HEALTHCARE MANAGEMENT CONSULTANCY | Healthcare Setup, Licensing &amp; Operations — Sharjah &amp; Dubai, UAE</title>
+    <meta name="description" content="AL SAAH HEALTHCARE MANAGEMENT CONSULTANCY operating across Sharjah & Dubai (Al Zahraa St., Near Al Zahra Hospital, Sharjah / Dubai, UAE). B2B clinic & facility setup, DHA & MOHAP regulatory/licensing guidance, operational workflow optimization, and quality compliance advisory.">
+    <meta name="keywords" content="AL SAAH HEALTHCARE MANAGEMENT CONSULTANCY, Healthcare Management Consultancy Sharjah Dubai, Clinic Setup Sharjah Dubai, DHA MOHAP Licensing UAE, Al Zahraa St Sharjah Healthcare Consultancy, Healthcare Operations Optimization UAE, Medical Quality Compliance Advisory">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="AL SAAH HEALTHCARE MANAGEMENT CONSULTANCY | Sharjah &amp; Dubai, UAE">
+    <meta property="og:description" content="Executive B2B healthcare facility planning, DHA & MOHAP licensing guidance, operational efficiency, and quality compliance advisory across Sharjah and Dubai.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_AE">
+
+    <!-- JSON-LD Schema for B2B Healthcare Management Consultancy in Sharjah & Dubai, UAE -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "AL SAAH HEALTHCARE MANAGEMENT CONSULTANCY",
+      "description": "B2B healthcare management consultancy specializing in clinic and healthcare facility setup, regulatory and licensing guidance across DHA and MOHAP frameworks, operational workflow optimization, and quality compliance advisory in Sharjah and Dubai, UAE.",
+      "url": "https://alsaahhealthcare.ae",
+      "telephone": "+971-6-554-8910",
+      "email": "advisory@alsaahhealthcare.ae",
+      "serviceType": [
+        "Healthcare Facility Setup & Planning",
+        "Regulatory & Licensing Guidance (DHA / MOHAP)",
+        "Healthcare Operations & Workflow Optimization",
+        "Medical Quality & Compliance Advisory"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Al Zahraa St., Near Al Zahra Hospital",
+        "addressLocality": "Sharjah",
+        "addressRegion": "Sharjah & Dubai",
+        "addressCountry": "AE"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Sharjah"
+        },
+        {
+          "@type": "City",
+          "name": "Dubai"
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:30",
+          "closes": "18:30"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                        sans: ['"Inter"', '"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        navyExec: {
+                            950: '#050E1A',
+                            900: '#071324',
+                            800: '#0B1E38',
+                            700: '#122C4F',
+                        },
+                        surface: {
+                            off: '#F8FAFC',
+                            pure: '#FFFFFF',
+                            frost: '#F1F5F9',
+                            line: '#E2E8F0',
+                        },
+                        cyanAcc: {
+                            600: '#0284C7',
+                            500: '#06B6D4',
+                            400: '#22D3EE',
+                            100: '#CFFAFE',
+                            50: '#ECFEFF',
+                        }
+                    },
+                    boxShadow: {
+                        'card-flat': '0 4px 18px -4px rgba(7, 19, 36, 0.06), 0 2px 6px -1px rgba(2, 132, 199, 0.04)',
+                        'card-3d': '0 22px 44px -12px rgba(7, 19, 36, 0.14), 0 8px 18px -6px rgba(2, 132, 199, 0.10)',
+                        'panel-dark': '0 28px 60px -15px rgba(5, 14, 26, 0.65), 0 0 0 1px rgba(34, 211, 238, 0.14)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Crisp Architectural Grid Overlay */
+        .arch-grid-light {
+            background-size: 40px 40px;
+            background-image:
+                linear-gradient(to right, rgba(11, 30, 56, 0.045) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(11, 30, 56, 0.045) 1px, transparent 1px);
+        }
+        .arch-grid-dark {
+            background-size: 44px 44px;
+            background-image:
+                linear-gradient(to right, rgba(34, 211, 238, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(34, 211, 238, 0.06) 1px, transparent 1px);
+        }
+
+        /* 3D Perspective Card Tilt & Layered Depth */
+        .perspective-container {
+            perspective: 1200px;
+        }
+        .card-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+            will-change: transform;
+        }
+        .card-3d-spring {
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .depth-elevate-1 {
+            transform: translateZ(16px);
+        }
+        .depth-elevate-2 {
+            transform: translateZ(28px);
+        }
+
+        /* Smooth Scroll Reveal */
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-surface-off text-navyExec-900 font-sans antialiased selection:bg-cyanAcc-600 selection:text-white overflow-x-hidden">
+
+    <!-- 1. Sticky Top Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-xl border-b border-surface-line shadow-card-flat">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Wordmark + Architectural CAD Cross Mark -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-navyExec-900 border border-cyanAcc-500/40 flex items-center justify-center text-cyanAcc-400 shadow-md shadow-navyExec-900/15 group-hover:border-cyanAcc-400 group-hover:scale-105 transition-all">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="3" class="stroke-cyanAcc-400/45" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v10M7 12h10" class="stroke-cyanAcc-400" />
+                        </svg>
+                    </div>
+                    <div class="max-w-[215px] sm:max-w-none">
+                        <span class="font-display text-sm sm:text-base font-extrabold tracking-tight text-navyExec-900 block leading-tight uppercase">
+                            AL SAAH HEALTHCARE <span class="text-cyanAcc-600">MANAGEMENT CONSULTANCY</span>
+                        </span>
+                        <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-500 mt-0.5 block">
+                            Sharjah &amp; Dubai • UAE
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-7">
+                    <a href="#services" class="text-sm font-semibold text-slate-700 hover:text-cyanAcc-600 transition-colors">Advisory Services</a>
+                    <a href="#process" class="text-sm font-semibold text-slate-700 hover:text-cyanAcc-600 transition-colors">Process</a>
+                    <a href="#coverage" class="text-sm font-semibold text-slate-700 hover:text-cyanAcc-600 transition-colors">UAE Coverage</a>
+                    <a href="#consultation" class="text-sm font-semibold text-slate-700 hover:text-cyanAcc-600 transition-colors">Consultation</a>
+                    <button type="button" onclick="scrollToConsultation()" class="inline-flex items-center px-5 py-2.5 rounded-xl bg-navyExec-900 text-white font-semibold text-sm hover:bg-navyExec-800 border border-navyExec-800 hover:border-cyanAcc-500 transition-all shadow-md">
+                        <span>Request Consultation</span>
+                        <svg class="w-4 h-4 ml-2 text-cyanAcc-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl bg-surface-frost border border-surface-line text-navyExec-900 hover:border-cyanAcc-600 transition-colors">
+                    <svg id="nav-open-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="nav-close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <div id="mobile-drawer" class="hidden lg:hidden bg-white border-b border-surface-line px-4 pt-2 pb-6 space-y-2 shadow-card-3d">
+            <a href="#services" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-navyExec-900 hover:bg-cyanAcc-50 hover:text-cyanAcc-600">Advisory Services</a>
+            <a href="#process" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-navyExec-900 hover:bg-cyanAcc-50 hover:text-cyanAcc-600">Process</a>
+            <a href="#coverage" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-navyExec-900 hover:bg-cyanAcc-50 hover:text-cyanAcc-600">UAE Coverage</a>
+            <a href="#consultation" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-navyExec-900 hover:bg-cyanAcc-50 hover:text-cyanAcc-600">Consultation</a>
+            <div class="pt-2">
+                <button type="button" onclick="scrollToConsultation()" class="mobile-link w-full py-3.5 px-5 rounded-xl bg-navyExec-900 text-white font-semibold text-base hover:bg-navyExec-800 transition-colors">
+                    Request Consultation
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Executive Hero Section -->
+    <section class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 bg-surface-off arch-grid-light border-b border-surface-line overflow-hidden">
+        <!-- Subtle Cyan & Navy Architectural Glows -->
+        <div class="absolute -top-24 right-0 w-[460px] h-[460px] rounded-full bg-cyanAcc-500/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-24 w-[400px] h-[400px] rounded-full bg-navyExec-800/10 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                <!-- Left Executive Copy & CTAs -->
+                <div class="lg:col-span-6 space-y-6 reveal-section">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-cyanAcc-500/35 shadow-card-flat">
+                        <span class="w-2 h-2 rounded-full bg-cyanAcc-500"></span>
+                        <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-navyExec-800">Sharjah &amp; Dubai B2B Healthcare Advisory</span>
+                        <span class="text-slate-300">|</span>
+                        <span class="text-xs font-medium text-cyanAcc-600">DHA • MOHAP • Sharjah</span>
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-navyExec-900 leading-[1.08] tracking-tight">
+                        Precision Healthcare Setup, <span class="text-cyanAcc-600">Licensing &amp; Operational Excellence</span> Across the UAE.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+                        From our operational hub on <strong class="text-navyExec-900 font-semibold">Al Zahraa St., Near Al Zahra Hospital</strong> serving both <strong class="text-navyExec-900 font-semibold">Sharjah and Dubai</strong>, we guide healthcare investors, hospital groups, and specialty clinics from architectural blueprint to regulatory approval and sustainable clinical performance.
+                    </p>
+
+                    <!-- Primary & Secondary CTAs -->
+                    <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <button type="button" onclick="scrollToConsultation()" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-navyExec-900 text-white font-semibold text-sm sm:text-base hover:bg-navyExec-800 transition-all shadow-card-3d">
+                            <span>Request B2B Consultation</span>
+                            <svg class="w-4 h-4 ml-2 text-cyanAcc-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </button>
+                        <a href="#services" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-white border border-surface-line text-navyExec-900 font-semibold text-sm sm:text-base hover:border-cyanAcc-600 hover:bg-cyanAcc-50/40 transition-all shadow-card-flat">
+                            Explore Consultancy Pillars
+                        </a>
+                    </div>
+
+                    <!-- Executive KPI Row -->
+                    <div class="pt-6 grid grid-cols-3 gap-4 border-t border-surface-line max-w-lg">
+                        <div>
+                            <span class="font-mono text-2xl sm:text-3xl font-bold text-navyExec-900 block">85+</span>
+                            <span class="text-xs text-slate-500 mt-0.5 block">Facilities &amp; Clinics Advised</span>
+                        </div>
+                        <div>
+                            <span class="font-mono text-2xl sm:text-3xl font-bold text-cyanAcc-600 block">100%</span>
+                            <span class="text-xs text-slate-500 mt-0.5 block">Regulatory Alignment Focus</span>
+                        </div>
+                        <div>
+                            <span class="font-mono text-2xl sm:text-3xl font-bold text-navyExec-900 block">2 Emirates</span>
+                            <span class="text-xs text-slate-500 mt-0.5 block">Sharjah &amp; Dubai Coverage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Structured 3D-Styled Advisory Overview Panel with Interactive Pillar Tabs & Metrics -->
+                <div class="lg:col-span-6 perspective-container reveal-section">
+                    <div id="hero-advisory-panel" class="card-3d bg-navyExec-900 arch-grid-dark text-white rounded-3xl p-5 sm:p-7 border border-cyanAcc-500/30 shadow-panel-dark space-y-5">
+                        <!-- Top Bar -->
+                        <div class="depth-elevate-2 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+                            <div>
+                                <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-cyanAcc-400 font-semibold block">Executive Advisory Matrix</span>
+                                <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-0.5">UAE Healthcare Governance &amp; Setup</h2>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-cyanAcc-500/15 border border-cyanAcc-400/40 text-cyanAcc-300 font-mono text-xs font-semibold">
+                                Sharjah • Dubai
+                            </span>
+                        </div>
+
+                        <!-- Interactive Pillar Selector Tabs -->
+                        <div class="depth-elevate-1 grid grid-cols-2 sm:grid-cols-4 gap-2" role="tablist" aria-label="Advisory pillar overview tabs">
+                            <button type="button" onclick="selectHeroPillar('setup', this)" class="hero-pillar-btn py-2.5 px-3 rounded-xl font-mono text-xs font-semibold bg-cyanAcc-500 text-navyExec-950 shadow-sm transition-all">
+                                Facility Setup
+                            </button>
+                            <button type="button" onclick="selectHeroPillar('licensing', this)" class="hero-pillar-btn py-2.5 px-3 rounded-xl font-mono text-xs font-semibold bg-navyExec-800 text-slate-300 border border-white/10 hover:border-cyanAcc-400/50 transition-all">
+                                Licensing
+                            </button>
+                            <button type="button" onclick="selectHeroPillar('operations', this)" class="hero-pillar-btn py-2.5 px-3 rounded-xl font-mono text-xs font-semibold bg-navyExec-800 text-slate-300 border border-white/10 hover:border-cyanAcc-400/50 transition-all">
+                                Operations
+                            </button>
+                            <button type="button" onclick="selectHeroPillar('quality', this)" class="hero-pillar-btn py-2.5 px-3 rounded-xl font-mono text-xs font-semibold bg-navyExec-800 text-slate-300 border border-white/10 hover:border-cyanAcc-400/50 transition-all">
+                                Quality &amp; Audit
+                            </button>
+                        </div>
+
+                        <!-- Dynamic Pillar Detail Box -->
+                        <div class="depth-elevate-2 rounded-2xl bg-navyExec-950/85 border border-cyanAcc-500/25 p-5 space-y-4">
+                            <div class="flex items-start justify-between gap-3">
+                                <div>
+                                    <span id="hp-code" class="font-mono text-[11px] uppercase tracking-widest text-cyanAcc-400 font-semibold block">PILLAR 01 • TURNKEY ARCHITECTURE</span>
+                                    <h3 id="hp-title" class="font-display text-xl sm:text-2xl font-bold text-white mt-1">
+                                        Clinic &amp; Facility Setup &amp; Planning
+                                    </h3>
+                                </div>
+                                <span id="hp-metric" class="font-mono text-sm sm:text-base font-bold text-cyanAcc-300 bg-cyanAcc-500/15 border border-cyanAcc-400/30 px-3 py-1 rounded-xl shrink-0">
+                                    12–20 Wks
+                                </span>
+                            </div>
+
+                            <p id="hp-desc" class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                End-to-end feasibility studies, specialty mix modeling, clinical layout zoning, medical equipment schedules, and CAPEX/OPEX budgeting for clinics and medical centers.
+                            </p>
+
+                            <!-- 3 Mini Metrics Row -->
+                            <div id="hp-stats" class="grid grid-cols-3 gap-2.5 pt-2 border-t border-white/10 font-mono text-xs">
+                                <div class="p-2.5 rounded-xl bg-navyExec-900 border border-white/10">
+                                    <span class="text-slate-400 text-[10px] block">SCOPE</span>
+                                    <span class="text-white font-semibold mt-0.5 block">Feasibility–Launch</span>
+                                </div>
+                                <div class="p-2.5 rounded-xl bg-navyExec-900 border border-white/10">
+                                    <span class="text-slate-400 text-[10px] block">LAYOUTS</span>
+                                    <span class="text-cyanAcc-300 font-semibold mt-0.5 block">Code-Ready CAD</span>
+                                </div>
+                                <div class="p-2.5 rounded-xl bg-navyExec-900 border border-white/10">
+                                    <span class="text-slate-400 text-[10px] block">GOVERNANCE</span>
+                                    <span class="text-white font-semibold mt-0.5 block">Milestone CAPEX</span>
+                                </div>
+                            </div>
+
+                            <div class="pt-2 flex items-center justify-between text-xs">
+                                <span class="text-slate-400">Office: Al Zahraa St., Near Al Zahra Hospital</span>
+                                <button type="button" id="hp-select-btn" onclick="selectServiceForConsultation('Clinic/Facility Setup & Planning')" class="font-semibold text-cyanAcc-400 hover:text-cyanAcc-300 underline underline-offset-4">
+                                    Scope This Pillar →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Core Consultancy Pillars & Services -->
+    <section id="services" class="py-20 sm:py-28 bg-white border-b border-surface-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14 reveal-section">
+                <span class="font-mono text-xs font-bold uppercase tracking-[0.22em] text-cyanAcc-600">Core Consultancy Pillars</span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-navyExec-900 mt-2">
+                    Structured Advisory Across Every Stage of Healthcare Operations
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                    Click any consultancy pillar below to pre-select it in the B2B consultation request form and initiate a tailored scoping discussion.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 perspective-container">
+                <!-- Pillar 1: Clinic/Facility Setup & Planning -->
+                <article class="card-3d bg-surface-off rounded-3xl p-7 sm:p-8 border border-surface-line hover:border-cyanAcc-600 shadow-card-flat hover:shadow-card-3d flex flex-col justify-between reveal-section">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-12 h-12 rounded-2xl bg-navyExec-900 text-cyanAcc-400 flex items-center justify-center shadow-md">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                                </svg>
+                            </div>
+                            <span class="font-mono text-xs font-semibold text-cyanAcc-600 bg-cyanAcc-50 border border-cyanAcc-500/25 px-3 py-1 rounded-full">Pillar 01</span>
+                        </div>
+
+                        <h3 class="font-display text-2xl font-bold text-navyExec-900">Clinic/Facility Setup &amp; Planning</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Comprehensive market feasibility, specialty mix planning, functional space zoning, and equipment specification for new clinics, day-surgery centers, and specialty practices.
+                        </p>
+
+                        <div class="pt-3 border-t border-surface-line">
+                            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-navyExec-800 block mb-2">Key Deliverables</span>
+                            <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Feasibility study, catchment demand &amp; financial ROI modeling</span>
+                                </li>
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Clinical room adjacency, patient/sterile flow &amp; layout drawings</span>
+                                </li>
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Medical equipment schedule, vendor BOQ &amp; launch readiness plan</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 mt-6 border-t border-surface-line">
+                        <button type="button" onclick="selectServiceForConsultation('Clinic/Facility Setup & Planning')" class="w-full py-3.5 px-5 rounded-xl bg-navyExec-900 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider hover:bg-cyanAcc-600 transition-colors">
+                            Select Facility Setup Advisory
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Pillar 2: Regulatory & Licensing Guidance -->
+                <article class="card-3d bg-surface-off rounded-3xl p-7 sm:p-8 border border-surface-line hover:border-cyanAcc-600 shadow-card-flat hover:shadow-card-3d flex flex-col justify-between reveal-section">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-12 h-12 rounded-2xl bg-cyanAcc-600 text-white flex items-center justify-center shadow-md shadow-cyanAcc-600/20">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
+                            <span class="font-mono text-xs font-semibold text-cyanAcc-600 bg-cyanAcc-50 border border-cyanAcc-500/25 px-3 py-1 rounded-full">Pillar 02</span>
+                        </div>
+
+                        <h3 class="font-display text-2xl font-bold text-navyExec-900">Regulatory &amp; Licensing Guidance</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Structured navigation of UAE healthcare licensing pathways across <strong class="text-navyExec-900">DHA (Dubai)</strong> and <strong class="text-navyExec-900">MOHAP / Sharjah</strong> frameworks for facilities, medical directors, physicians, and allied professionals.
+                        </p>
+
+                        <div class="pt-3 border-t border-surface-line">
+                            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-navyExec-800 block mb-2">Key Deliverables</span>
+                            <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Facility licensing roadmap &amp; engineering design compliance review</span>
+                                </li>
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Physician, specialist &amp; allied health credentialing coordination</span>
+                                </li>
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Pre-inspection readiness checklists &amp; authority query resolution</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 mt-6 border-t border-surface-line">
+                        <button type="button" onclick="selectServiceForConsultation('Regulatory & Licensing Guidance')" class="w-full py-3.5 px-5 rounded-xl bg-navyExec-900 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider hover:bg-cyanAcc-600 transition-colors">
+                            Select Licensing Guidance
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Pillar 3: Operations & Workflow Optimization -->
+                <article class="card-3d bg-surface-off rounded-3xl p-7 sm:p-8 border border-surface-line hover:border-cyanAcc-600 shadow-card-flat hover:shadow-card-3d flex flex-col justify-between reveal-section">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-12 h-12 rounded-2xl bg-cyanAcc-600 text-white flex items-center justify-center shadow-md shadow-cyanAcc-600/20">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                                </svg>
+                            </div>
+                            <span class="font-mono text-xs font-semibold text-cyanAcc-600 bg-cyanAcc-50 border border-cyanAcc-500/25 px-3 py-1 rounded-full">Pillar 03</span>
+                        </div>
+
+                        <h3 class="font-display text-2xl font-bold text-navyExec-900">Operations &amp; Workflow Optimization</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Practical operational re-engineering to eliminate patient bottlenecks, elevate room utilization, streamline revenue cycle &amp; insurance coding, and improve staff productivity.
+                        </p>
+
+                        <div class="pt-3 border-t border-surface-line">
+                            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-navyExec-800 block mb-2">Key Deliverables</span>
+                            <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Patient journey mapping, wait-time reduction &amp; clinic throughput</span>
+                                </li>
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Standard Operating Procedures (SOPs), shift rosters &amp; KPI dashboards</span>
+                                </li>
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>RCM, insurance claim hygiene &amp; EMR/HIS workflow alignment</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 mt-6 border-t border-surface-line">
+                        <button type="button" onclick="selectServiceForConsultation('Operations & Workflow Optimization')" class="w-full py-3.5 px-5 rounded-xl bg-navyExec-900 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider hover:bg-cyanAcc-600 transition-colors">
+                            Select Operations Optimization
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Pillar 4: Quality & Compliance Advisory -->
+                <article class="card-3d bg-surface-off rounded-3xl p-7 sm:p-8 border border-surface-line hover:border-cyanAcc-600 shadow-card-flat hover:shadow-card-3d flex flex-col justify-between reveal-section">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="w-12 h-12 rounded-2xl bg-navyExec-900 text-cyanAcc-400 flex items-center justify-center shadow-md">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+                                </svg>
+                            </div>
+                            <span class="font-mono text-xs font-semibold text-cyanAcc-600 bg-cyanAcc-50 border border-cyanAcc-500/25 px-3 py-1 rounded-full">Pillar 04</span>
+                        </div>
+
+                        <h3 class="font-display text-2xl font-bold text-navyExec-900">Quality &amp; Compliance Advisory</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Continuous clinical governance, infection prevention &amp; control (IPC), patient safety audits, and accreditation readiness to safeguard standards and inspection outcomes.
+                        </p>
+
+                        <div class="pt-3 border-t border-surface-line">
+                            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-navyExec-800 block mb-2">Key Deliverables</span>
+                            <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Mock regulatory &amp; quality compliance audits with CAPA plans</span>
+                                </li>
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Infection control, medical waste &amp; medication safety protocols</span>
+                                </li>
+                                <li class="flex items-start space-x-2.5">
+                                    <span class="text-cyanAcc-600 font-bold mt-0.5">▸</span>
+                                    <span>Clinical governance committees, incident reporting &amp; staff training</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 mt-6 border-t border-surface-line">
+                        <button type="button" onclick="selectServiceForConsultation('Quality & Compliance Advisory')" class="w-full py-3.5 px-5 rounded-xl bg-navyExec-900 text-white font-semibold text-xs sm:text-sm uppercase tracking-wider hover:bg-cyanAcc-600 transition-colors">
+                            Select Quality &amp; Compliance
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Step-by-Step Engagement Process -->
+    <section id="process" class="py-20 sm:py-28 bg-surface-off arch-grid-light border-b border-surface-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal-section">
+                <span class="font-mono text-xs font-bold uppercase tracking-[0.22em] text-cyanAcc-600">Engagement Methodology</span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-navyExec-900 mt-2">
+                    Three-Phase B2B Execution Process
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                    Select any phase below to inspect milestone outputs, governance cadence, and executive deliverables.
+                </p>
+            </div>
+
+            <!-- 3 Step Selector Cards -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 reveal-section">
+                <!-- Step 1 -->
+                <button type="button" onclick="selectProcessPhase(1, this)" class="process-step-btn text-left p-7 rounded-3xl bg-navyExec-900 text-white border-2 border-cyanAcc-500 shadow-card-3d transition-all flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs font-bold uppercase tracking-widest text-cyanAcc-400">Step 01</span>
+                            <span class="font-mono text-xs text-cyanAcc-200 bg-white/10 px-2.5 py-0.5 rounded-full">Weeks 1–3</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white">Discovery &amp; Audit</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Site/facility walk-through, regulatory gap assessment, financial &amp; workflow diagnostic, and stakeholder alignment.
+                        </p>
+                    </div>
+                    <span class="font-mono text-xs font-semibold text-cyanAcc-400 inline-flex items-center">
+                        <span>Inspect Phase 1 Scope</span>
+                        <span class="ml-1.5">→</span>
+                    </span>
+                </button>
+
+                <!-- Step 2 -->
+                <button type="button" onclick="selectProcessPhase(2, this)" class="process-step-btn text-left p-7 rounded-3xl bg-white text-navyExec-900 border border-surface-line hover:border-cyanAcc-600 shadow-card-flat transition-all flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs font-bold uppercase tracking-widest text-cyanAcc-600">Step 02</span>
+                            <span class="font-mono text-xs text-slate-600 bg-surface-frost px-2.5 py-0.5 rounded-full">Weeks 3–6</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-navyExec-900">Strategy &amp; Roadmap</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Detailed licensing &amp; compliance blueprint, facility layout &amp; BOQ alignment, SOP architecture, and phased budget plan.
+                        </p>
+                    </div>
+                    <span class="font-mono text-xs font-semibold text-cyanAcc-600 inline-flex items-center">
+                        <span>Inspect Phase 2 Scope</span>
+                        <span class="ml-1.5">→</span>
+                    </span>
+                </button>
+
+                <!-- Step 3 -->
+                <button type="button" onclick="selectProcessPhase(3, this)" class="process-step-btn text-left p-7 rounded-3xl bg-white text-navyExec-900 border border-surface-line hover:border-cyanAcc-600 shadow-card-flat transition-all flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs font-bold uppercase tracking-widest text-cyanAcc-600">Step 03</span>
+                            <span class="font-mono text-xs text-slate-600 bg-surface-frost px-2.5 py-0.5 rounded-full">Execution &amp; Go-Live</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-navyExec-900">Implementation &amp; Support</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Hands-on submission &amp; inspection support, staff onboarding, workflow go-live stabilization, and ongoing KPI monitoring.
+                        </p>
+                    </div>
+                    <span class="font-mono text-xs font-semibold text-cyanAcc-600 inline-flex items-center">
+                        <span>Inspect Phase 3 Scope</span>
+                        <span class="ml-1.5">→</span>
+                    </span>
+                </button>
+            </div>
+
+            <!-- Interactive Phase Detail Inspector Panel -->
+            <div id="process-inspector" class="mt-8 bg-white rounded-3xl p-6 sm:p-8 border border-cyanAcc-500/30 shadow-card-3d reveal-section">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                    <div class="lg:col-span-7 space-y-2">
+                        <span id="pi-badge" class="font-mono text-xs font-bold uppercase tracking-widest text-cyanAcc-600 block">
+                            PHASE 01 • DISCOVERY &amp; DIAGNOSTIC AUDIT
+                        </span>
+                        <h3 id="pi-title" class="font-display text-2xl sm:text-3xl font-bold text-navyExec-900">
+                            Baseline Assessment, Regulatory Gap Analysis &amp; Operational Audit
+                        </h3>
+                        <p id="pi-desc" class="text-sm text-slate-600 leading-relaxed">
+                            We evaluate existing premises, planned floor plans, target specialties, and current operational bottlenecks across Sharjah or Dubai—producing a clear gap register and risk matrix before capital is committed.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-3 bg-surface-off p-4 rounded-2xl border border-surface-line">
+                        <div>
+                            <span class="font-mono text-[10px] uppercase text-slate-500 block">Primary Output</span>
+                            <p id="pi-output" class="text-xs font-bold text-navyExec-900 mt-1">Gap &amp; Feasibility Audit Report</p>
+                        </div>
+                        <div>
+                            <span class="font-mono text-[10px] uppercase text-slate-500 block">Governance Cadence</span>
+                            <p id="pi-cadence" class="text-xs font-bold text-cyanAcc-600 mt-1">Weekly Executive Readout</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. UAE Market Credibility Section (Sharjah & Dubai Healthcare Ecosystems) -->
+    <section id="coverage" class="py-20 sm:py-28 bg-navyExec-900 arch-grid-dark text-white border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start reveal-section">
+                <!-- Left Sharjah & Dubai Ecosystem Credibility -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="font-mono text-xs font-bold uppercase tracking-[0.22em] text-cyanAcc-400">UAE Healthcare Ecosystem</span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-white leading-tight">
+                        Anchored in Sharjah. Connected Across Dubai.
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Positioned on <strong class="text-white font-semibold">Al Zahraa St., Near Al Zahra Hospital</strong> in Sharjah with seamless corridor connectivity into <strong class="text-white font-semibold">Dubai</strong>, our consultancy bridges hospital-adjacent medical precincts, polyclinics, specialty centers, and healthcare investors across both Emirates.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="p-5 rounded-2xl bg-navyExec-950/80 border border-cyanAcc-500/25 space-y-2">
+                            <span class="font-mono text-xs font-bold text-cyanAcc-400 uppercase block">Sharjah Corridor</span>
+                            <h3 class="font-display text-lg font-bold text-white">Al Zahraa St. &amp; Medical Hubs</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Direct proximity to Al Zahra Hospital and key Sharjah healthcare zones—supporting family clinics, dental/specialty centers, and MOHAP/local compliance alignment.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-navyExec-950/80 border border-cyanAcc-500/25 space-y-2">
+                            <span class="font-mono text-xs font-bold text-cyanAcc-400 uppercase block">Dubai Corridor</span>
+                            <h3 class="font-display text-lg font-bold text-white">DHA &amp; Outpatient Growth Zones</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Advisory across Dubai outpatient healthcare developments—guiding facility planning, DHA licensing readiness, patient flow efficiency, and clinical quality systems.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Operational Benchmarks & Governance Strengths -->
+                <div class="lg:col-span-6 space-y-5">
+                    <div class="p-6 sm:p-7 rounded-3xl bg-navyExec-950/85 border border-white/10 space-y-5">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                            <h3 class="font-display text-xl font-bold text-white">Operational Benchmarks &amp; Governance Strengths</h3>
+                            <span class="font-mono text-xs text-cyanAcc-400">B2B Standards</span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-4 rounded-2xl bg-navyExec-900 border border-white/10">
+                                <span class="font-mono text-2xl font-bold text-cyanAcc-400 block">-28%</span>
+                                <span class="text-xs text-slate-300 mt-1 block">Average Patient Wait-Time Reduction</span>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-navyExec-900 border border-white/10">
+                                <span class="font-mono text-2xl font-bold text-white block">96%+</span>
+                                <span class="text-xs text-slate-300 mt-1 block">First-Pass Submission &amp; Audit Readiness</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-xs sm:text-sm text-slate-300 pt-2">
+                            <li class="flex items-start space-x-2.5">
+                                <span class="text-cyanAcc-400 font-bold">✓</span>
+                                <span><strong class="text-white">Multi-Emirate Practicality:</strong> Clear understanding of Sharjah &amp; Dubai clinic economics, staffing ratios, and compliance documentation.</span>
+                            </li>
+                            <li class="flex items-start space-x-2.5">
+                                <span class="text-cyanAcc-400 font-bold">✓</span>
+                                <span><strong class="text-white">Audit-First Documentation:</strong> Structured SOPs, credentialing checklists, and quality logs built for real-world inspections.</span>
+                            </li>
+                            <li class="flex items-start space-x-2.5">
+                                <span class="text-cyanAcc-400 font-bold">✓</span>
+                                <span><strong class="text-white">Board-Ready Reporting:</strong> Transparent milestone tracking, cost control visibility, and actionable operational KPIs.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. B2B Consultation Request Form -->
+    <section id="consultation" class="py-20 sm:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Left Executive Briefing Note -->
+                <div class="lg:col-span-5 space-y-6 reveal-section">
+                    <span class="font-mono text-xs font-bold uppercase tracking-[0.22em] text-cyanAcc-600">B2B Consultation Desk</span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-navyExec-900 leading-tight">
+                        Request a Healthcare Management Consultation
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Planning a new clinic in Sharjah or Dubai, navigating licensing/compliance milestones, or optimizing an existing facility? Share your project brief below to generate an instant reference summary.
+                    </p>
+
+                    <div class="p-6 rounded-3xl bg-surface-off border border-surface-line space-y-3">
+                        <span class="font-mono text-xs font-bold uppercase tracking-wider text-cyanAcc-600 block">Advisory Coverage</span>
+                        <p class="text-sm font-semibold text-navyExec-900">Al Zahraa St., Near Al Zahra Hospital, Sharjah / Dubai, UAE</p>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Direct consultations available in person (Sharjah / Dubai corridor) or via executive briefing call.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right B2B Consultation Request Form & Instant Confirmation State -->
+                <div class="lg:col-span-7 reveal-section">
+                    <div class="bg-surface-off p-6 sm:p-10 rounded-3xl border border-surface-line shadow-card-3d">
+                        <form id="b2b-consultation-form" class="space-y-5" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="b2b-name" class="block font-mono text-xs font-semibold uppercase tracking-wider text-navyExec-900 mb-2">Full Name *</label>
+                                    <input type="text" id="b2b-name" name="fullName" required placeholder="e.g. Dr. Tariq Al-Suwaidi"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-white border border-surface-line text-navyExec-900 placeholder-slate-400 text-sm focus:outline-none focus:border-cyanAcc-600 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="b2b-org" class="block font-mono text-xs font-semibold uppercase tracking-wider text-navyExec-900 mb-2">Organization / Clinic Name *</label>
+                                    <input type="text" id="b2b-org" name="organization" required placeholder="e.g. Al Noor Specialty Polyclinic"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-white border border-surface-line text-navyExec-900 placeholder-slate-400 text-sm focus:outline-none focus:border-cyanAcc-600 transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="b2b-contact" class="block font-mono text-xs font-semibold uppercase tracking-wider text-navyExec-900 mb-2">Email / Phone *</label>
+                                    <input type="text" id="b2b-contact" name="emailOrPhone" required placeholder="e.g. name@clinic.ae or +971 50 000 0000"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-white border border-surface-line text-navyExec-900 placeholder-slate-400 text-sm focus:outline-none focus:border-cyanAcc-600 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="b2b-service" class="block font-mono text-xs font-semibold uppercase tracking-wider text-navyExec-900 mb-2">Service Needed *</label>
+                                    <select id="b2b-service" name="serviceNeeded"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-white border border-surface-line text-navyExec-900 text-sm focus:outline-none focus:border-cyanAcc-600 transition-colors">
+                                        <option value="Clinic/Facility Setup & Planning">Clinic/Facility Setup &amp; Planning</option>
+                                        <option value="Regulatory & Licensing Guidance">Regulatory &amp; Licensing Guidance</option>
+                                        <option value="Operations & Workflow Optimization">Operations &amp; Workflow Optimization</option>
+                                        <option value="Quality & Compliance Advisory">Quality &amp; Compliance Advisory</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="b2b-brief" class="block font-mono text-xs font-semibold uppercase tracking-wider text-navyExec-900 mb-2">Project Brief *</label>
+                                <textarea id="b2b-brief" name="projectBrief" rows="4" required placeholder="Outline your target emirate (Sharjah or Dubai), facility stage or operational goals, and timeline..."
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-surface-line text-navyExec-900 placeholder-slate-400 text-sm focus:outline-none focus:border-cyanAcc-600 transition-colors"></textarea>
+                            </div>
+
+                            <!-- Inline Validation Error Box -->
+                            <div id="b2b-error-box" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+
+                            <button type="submit" class="w-full py-4 px-6 rounded-xl bg-navyExec-900 text-white font-bold text-sm sm:text-base uppercase tracking-wider hover:bg-cyanAcc-600 transition-all shadow-card-3d">
+                                Submit Consultation Request
+                            </button>
+                        </form>
+
+                        <!-- Instant Confirmation State with Reference Brief Summary + Copy & Reset Options -->
+                        <div id="b2b-confirmation-state" class="hidden py-5 space-y-5">
+                            <div class="flex items-start space-x-3.5">
+                                <div class="w-11 h-11 rounded-2xl bg-cyanAcc-600 text-white flex items-center justify-center shrink-0 shadow-md">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span id="b2b-ref-id" class="font-mono text-xs font-bold uppercase tracking-widest text-cyanAcc-600 block">
+                                        BRIEF REF: ASH-UAE-4820
+                                    </span>
+                                    <h3 class="font-display text-2xl font-bold text-navyExec-900 mt-0.5">Consultation Brief Confirmed</h3>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+                                        Your B2B inquiry summary is ready below. Copy the brief summary or reset to submit another inquiry.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Formatted Brief Summary Card -->
+                            <div id="b2b-summary-output" class="p-5 rounded-2xl bg-white border border-cyanAcc-500/35 font-mono text-xs sm:text-sm text-navyExec-900 space-y-1.5 leading-relaxed whitespace-pre-line"></div>
+
+                            <!-- Copy Feedback Banner -->
+                            <div id="b2b-copy-feedback" class="hidden text-xs font-semibold text-cyanAcc-600">
+                                Brief summary copied to clipboard.
+                            </div>
+
+                            <!-- Action Buttons: Copy Summary & Reset -->
+                            <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                                <button type="button" id="b2b-copy-btn" class="flex-1 py-3.5 px-5 rounded-xl bg-cyanAcc-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider hover:bg-navyExec-900 transition-colors shadow-sm">
+                                    Copy Brief Summary
+                                </button>
+                                <button type="button" id="b2b-reset-btn" class="py-3.5 px-5 rounded-xl bg-white border border-surface-line text-navyExec-900 font-semibold text-xs sm:text-sm uppercase tracking-wider hover:border-cyanAcc-600 transition-colors">
+                                    Reset / New Brief
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer (Full Address, Contact Channels & Strictly 'Designed by OneC Infinity' Bottom Line) -->
+    <footer class="bg-navyExec-950 text-slate-300 pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <!-- Col 1: Brand & Positioning -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-navyExec-900 border border-cyanAcc-500/40 flex items-center justify-center text-cyanAcc-400">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="3" class="stroke-cyanAcc-400/45" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v10M7 12h10" class="stroke-cyanAcc-400" />
+                            </svg>
+                        </div>
+                        <span class="font-display text-sm sm:text-base font-extrabold uppercase text-white">
+                            AL SAAH HEALTHCARE MANAGEMENT CONSULTANCY
+                        </span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+                        B2B healthcare facility planning, regulatory &amp; licensing guidance, operational workflow optimization, and quality compliance advisory across Sharjah and Dubai, UAE.
+                    </p>
+                </div>
+
+                <!-- Col 2: Navigation Links -->
+                <div class="md:col-span-3 space-y-3">
+                    <h3 class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-cyanAcc-400">Consultancy</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li><a href="#services" class="hover:text-cyanAcc-400 transition-colors">Advisory Services</a></li>
+                        <li><a href="#process" class="hover:text-cyanAcc-400 transition-colors">Engagement Process</a></li>
+                        <li><a href="#coverage" class="hover:text-cyanAcc-400 transition-colors">Sharjah &amp; Dubai Coverage</a></li>
+                        <li><a href="#consultation" class="hover:text-cyanAcc-400 transition-colors">Request Consultation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Full Address & Contact Channels -->
+                <div class="md:col-span-4 space-y-3">
+                    <h3 class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-cyanAcc-400">Address &amp; Contact</h3>
+                    <p class="text-sm text-white font-medium leading-relaxed">
+                        Al Zahraa St., Near Al Zahra Hospital, Sharjah / Dubai, UAE
+                    </p>
+                    <p class="font-mono text-xs text-slate-300 leading-relaxed">
+                        Tel: +971 6 554 8910<br>
+                        Direct: +971 50 721 4490<br>
+                        Email: advisory@alsaahhealthcare.ae<br>
+                        Hours: Mon – Sat, 8:30 AM – 6:30 PM
+                    </p>
+                </div>
+            </div>
+
+            <!-- Clean Bottom Line Strictly Containing Only: Designed by OneC Infinity -->
+            <div class="pt-8 text-center">
+                <p class="text-xs sm:text-sm font-mono tracking-widest uppercase text-slate-400">Designed by OneC Infinity</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        const HERO_PILLARS = {
+            setup: {
+                code: 'PILLAR 01 • TURNKEY ARCHITECTURE',
+                title: 'Clinic & Facility Setup & Planning',
+                metric: '12–20 Wks',
+                desc: 'End-to-end feasibility studies, specialty mix modeling, clinical layout zoning, medical equipment schedules, and CAPEX/OPEX budgeting for clinics and medical centers.',
+                stats: [
+                    { label: 'SCOPE', value: 'Feasibility–Launch', accent: false },
+                    { label: 'LAYOUTS', value: 'Code-Ready CAD', accent: true },
+                    { label: 'GOVERNANCE', value: 'Milestone CAPEX', accent: false }
+                ],
+                service: 'Clinic/Facility Setup & Planning',
+                cta: 'Scope Facility Setup →'
+            },
+            licensing: {
+                code: 'PILLAR 02 • REGULATORY NAVIGATION',
+                title: 'Regulatory & Licensing Guidance',
+                metric: 'DHA • MOHAP',
+                desc: 'Structured facility licensing alignment, engineering/clinical design compliance reviews, and medical/allied health professional credentialing across Sharjah and Dubai.',
+                stats: [
+                    { label: 'FRAMEWORKS', value: 'DHA & MOHAP', accent: true },
+                    { label: 'CREDENTIALING', value: 'Clinical & Allied', accent: false },
+                    { label: 'READINESS', value: 'Inspection Prep', accent: false }
+                ],
+                service: 'Regulatory & Licensing Guidance',
+                cta: 'Scope Licensing Advisory →'
+            },
+            operations: {
+                code: 'PILLAR 03 • THROUGHPUT & EFFICIENCY',
+                title: 'Operations & Workflow Optimization',
+                metric: '-28% Wait',
+                desc: 'Patient journey optimization, room utilization modeling, SOP standardization, revenue cycle hygiene, and KPI governance for measurable operational efficiency.',
+                stats: [
+                    { label: 'PATIENT FLOW', value: 'Queue & Rooming', accent: false },
+                    { label: 'STANDARDS', value: 'Clinical SOPs', accent: true },
+                    { label: 'PERFORMANCE', value: 'KPI & RCM Audits', accent: false }
+                ],
+                service: 'Operations & Workflow Optimization',
+                cta: 'Scope Workflow Optimization →'
+            },
+            quality: {
+                code: 'PILLAR 04 • CLINICAL GOVERNANCE',
+                title: 'Quality & Compliance Advisory',
+                metric: '96%+ Audit',
+                desc: 'Mock regulatory and quality audits, CAPA action closure, infection prevention & control (IPC) protocols, and patient safety governance across multi-specialty teams.',
+                stats: [
+                    { label: 'ASSURANCE', value: 'Mock Audits & CAPA', accent: true },
+                    { label: 'SAFETY', value: 'IPC & Risk Logs', accent: false },
+                    { label: 'OVERSIGHT', value: 'Quality Committees', accent: false }
+                ],
+                service: 'Quality & Compliance Advisory',
+                cta: 'Scope Quality Advisory →'
+            }
+        };
+
+        const PROCESS_PHASES = {
+            1: {
+                badge: 'PHASE 01 • DISCOVERY & DIAGNOSTIC AUDIT',
+                title: 'Baseline Assessment, Regulatory Gap Analysis & Operational Audit',
+                desc: 'We evaluate existing premises, planned floor plans, target specialties, and current operational bottlenecks across Sharjah or Dubai—producing a clear gap register and risk matrix before capital is committed.',
+                output: 'Gap & Feasibility Audit Report',
+                cadence: 'Weekly Executive Readout'
+            },
+            2: {
+                badge: 'PHASE 02 • STRATEGY & EXECUTION ROADMAP',
+                title: 'Licensing Blueprint, Facility & Workflow Planning & Budget Alignment',
+                desc: 'We translate audit findings into a sequenced execution roadmap covering regulatory pathways, architectural/equipment specs, SOPs, staffing plans, and milestone timelines.',
+                output: 'Master Roadmap, SOPs & BOQ Plan',
+                cadence: 'Bi-Weekly Milestone Review'
+            },
+            3: {
+                badge: 'PHASE 03 • IMPLEMENTATION & ONGOING SUPPORT',
+                title: 'Launch Execution, Inspection Readiness & Operational Stabilization',
+                desc: 'We support submissions, pre-opening readiness, team onboarding, and live workflow tuning—ensuring sustained compliance and operational efficiency post-launch.',
+                output: 'Go-Live Handover & KPI Tracker',
+                cadence: 'Weekly / Monthly Retainer'
+            }
+        };
+
+        let latestBriefPlainText = '';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Mobile Menu Drawer Toggle
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileDrawer = document.getElementById('mobile-drawer');
+            const openIcon = document.getElementById('nav-open-icon');
+            const closeIcon = document.getElementById('nav-close-icon');
+
+            function toggleNav() {
+                const isHidden = mobileDrawer.classList.contains('hidden');
+                mobileDrawer.classList.toggle('hidden', !isHidden);
+                openIcon.classList.toggle('hidden', isHidden);
+                closeIcon.classList.toggle('hidden', !isHidden);
+                menuBtn.setAttribute('aria-expanded', String(isHidden));
+            }
+
+            menuBtn.addEventListener('click', toggleNav);
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileDrawer.classList.contains('hidden')) toggleNav();
+                });
+            });
+
+            // 2. Smooth Scroll Reveal Observer with Safety Fallback
+            const revealSections = document.querySelectorAll('.reveal-section');
+            const revealAll = () => revealSections.forEach(sec => sec.classList.add('is-visible'));
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+
+                revealSections.forEach(sec => observer.observe(sec));
+                setTimeout(revealAll, 1200);
+            } else {
+                revealAll();
+            }
+
+            // 3. Subtle 3D Perspective Tilt on Hover for Desktop Pointer Devices
+            const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+            if (finePointer) {
+                document.querySelectorAll('.card-3d').forEach(card => {
+                    const tiltLimit = card.id === 'hero-advisory-panel' ? 5 : 3.5;
+
+                    card.addEventListener('mouseenter', () => {
+                        card.classList.remove('card-3d-spring');
+                    });
+
+                    card.addEventListener('mousemove', (e) => {
+                        const rect = card.getBoundingClientRect();
+                        const normX = (e.clientX - rect.left) / rect.width - 0.5;
+                        const normY = (e.clientY - rect.top) / rect.height - 0.5;
+                        const rotX = (-normY * tiltLimit * 2).toFixed(2);
+                        const rotY = (normX * tiltLimit * 2).toFixed(2);
+                        card.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+                    });
+
+                    card.addEventListener('mouseleave', () => {
+                        card.classList.add('card-3d-spring');
+                        card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+                    });
+                });
+            }
+
+            // 4. B2B Consultation Request Form Validation, Confirmation State & Clipboard Copy
+            const form = document.getElementById('b2b-consultation-form');
+            const errorBox = document.getElementById('b2b-error-box');
+            const confirmState = document.getElementById('b2b-confirmation-state');
+            const refIdEl = document.getElementById('b2b-ref-id');
+            const summaryOutput = document.getElementById('b2b-summary-output');
+            const copyBtn = document.getElementById('b2b-copy-btn');
+            const copyFeedback = document.getElementById('b2b-copy-feedback');
+            const resetBtn = document.getElementById('b2b-reset-btn');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                errorBox.classList.add('hidden');
+                copyFeedback.classList.add('hidden');
+
+                const fullName = document.getElementById('b2b-name').value.trim();
+                const organization = document.getElementById('b2b-org').value.trim();
+                const emailOrPhone = document.getElementById('b2b-contact').value.trim();
+                const serviceNeeded = document.getElementById('b2b-service').value;
+                const projectBrief = document.getElementById('b2b-brief').value.trim();
+
+                if (!fullName || !organization || !emailOrPhone || !projectBrief) {
+                    errorBox.textContent = 'Please complete Full Name, Organization/Clinic Name, Email/Phone, and Project Brief.';
+                    errorBox.classList.remove('hidden');
+                    return;
+                }
+
+                const refCode = `ASH-UAE-${Math.floor(1000 + Math.random() * 9000)}`;
+                refIdEl.textContent = `BRIEF REF: ${refCode}`;
+
+                latestBriefPlainText = [
+                    `AL SAAH HEALTHCARE MANAGEMENT CONSULTANCY (${refCode})`,
+                    `Office: Al Zahraa St., Near Al Zahra Hospital, Sharjah / Dubai, UAE`,
+                    `Contact Name: ${fullName}`,
+                    `Organization / Clinic: ${organization}`,
+                    `Email / Phone: ${emailOrPhone}`,
+                    `Service Needed: ${serviceNeeded}`,
+                    `Project Brief: ${projectBrief}`
+                ].join('\n');
+
+                summaryOutput.textContent = latestBriefPlainText;
+
+                form.classList.add('hidden');
+                confirmState.classList.remove('hidden');
+            });
+
+            copyBtn.addEventListener('click', () => {
+                if (!latestBriefPlainText) return;
+                const tempTextarea = document.createElement('textarea');
+                tempTextarea.value = latestBriefPlainText;
+                tempTextarea.setAttribute('readonly', '');
+                tempTextarea.style.position = 'absolute';
+                tempTextarea.style.left = '-9999px';
+                document.body.appendChild(tempTextarea);
+                tempTextarea.select();
+                try {
+                    document.execCommand('copy');
+                    copyFeedback.textContent = 'Brief summary copied to clipboard.';
+                    copyFeedback.classList.remove('hidden');
+                } catch (err) {
+                    copyFeedback.textContent = 'Select and copy the summary text above manually.';
+                    copyFeedback.classList.remove('hidden');
+                }
+                document.body.removeChild(tempTextarea);
+            });
+
+            resetBtn.addEventListener('click', () => {
+                copyFeedback.classList.add('hidden');
+                confirmState.classList.add('hidden');
+                form.classList.remove('hidden');
+            });
+        });
+
+        // Switch Interactive Pillar Inside Hero Overview Panel
+        function selectHeroPillar(key, clickedTab) {
+            const data = HERO_PILLARS[key];
+            if (!data) return;
+
+            document.querySelectorAll('.hero-pillar-btn').forEach(btn => {
+                btn.className = 'hero-pillar-btn py-2.5 px-3 rounded-xl font-mono text-xs font-semibold bg-navyExec-800 text-slate-300 border border-white/10 hover:border-cyanAcc-400/50 transition-all';
+            });
+
+            if (clickedTab) {
+                clickedTab.className = 'hero-pillar-btn py-2.5 px-3 rounded-xl font-mono text-xs font-semibold bg-cyanAcc-500 text-navyExec-950 shadow-sm transition-all';
+            }
+
+            document.getElementById('hp-code').textContent = data.code;
+            document.getElementById('hp-title').textContent = data.title;
+            document.getElementById('hp-metric').textContent = data.metric;
+            document.getElementById('hp-desc').textContent = data.desc;
+
+            const statsContainer = document.getElementById('hp-stats');
+            statsContainer.innerHTML = data.stats.map(st => `
+                <div class="p-2.5 rounded-xl bg-navyExec-900 border border-white/10">
+                    <span class="text-slate-400 text-[10px] block">${escapeHtml(st.label)}</span>
+                    <span class="${st.accent ? 'text-cyanAcc-300' : 'text-white'} font-semibold mt-0.5 block">${escapeHtml(st.value)}</span>
+                </div>
+            `).join('');
+
+            const selectBtn = document.getElementById('hp-select-btn');
+            selectBtn.textContent = data.cta;
+            selectBtn.setAttribute('onclick', `selectServiceForConsultation('${data.service}')`);
+        }
+
+        // Switch Engagement Process Phase Inspector
+        function selectProcessPhase(phaseNum, clickedBtn) {
+            const data = PROCESS_PHASES[phaseNum];
+            if (!data) return;
+
+            document.querySelectorAll('.process-step-btn').forEach(btn => {
+                btn.className = 'process-step-btn text-left p-7 rounded-3xl bg-white text-navyExec-900 border border-surface-line hover:border-cyanAcc-600 shadow-card-flat transition-all flex flex-col justify-between space-y-5';
+                const stepTag = btn.querySelector('.font-mono.text-xs.font-bold');
+                const heading = btn.querySelector('h3');
+                const desc = btn.querySelector('p');
+                const link = btn.querySelector('.font-mono.text-xs.font-semibold');
+                if (stepTag) stepTag.className = 'font-mono text-xs font-bold uppercase tracking-widest text-cyanAcc-600';
+                if (heading) heading.className = 'font-display text-2xl font-bold text-navyExec-900';
+                if (desc) desc.className = 'text-xs sm:text-sm text-slate-600 leading-relaxed';
+                if (link) link.className = 'font-mono text-xs font-semibold text-cyanAcc-600 inline-flex items-center';
+            });
+
+            if (clickedBtn) {
+                clickedBtn.className = 'process-step-btn text-left p-7 rounded-3xl bg-navyExec-900 text-white border-2 border-cyanAcc-500 shadow-card-3d transition-all flex flex-col justify-between space-y-5';
+                const stepTag = clickedBtn.querySelector('.font-mono.text-xs.font-bold');
+                const heading = clickedBtn.querySelector('h3');
+                const desc = clickedBtn.querySelector('p');
+                const link = clickedBtn.querySelector('.font-mono.text-xs.font-semibold');
+                if (stepTag) stepTag.className = 'font-mono text-xs font-bold uppercase tracking-widest text-cyanAcc-400';
+                if (heading) heading.className = 'font-display text-2xl font-bold text-white';
+                if (desc) desc.className = 'text-xs sm:text-sm text-slate-300 leading-relaxed';
+                if (link) link.className = 'font-mono text-xs font-semibold text-cyanAcc-400 inline-flex items-center';
+            }
+
+            document.getElementById('pi-badge').textContent = data.badge;
+            document.getElementById('pi-title').textContent = data.title;
+            document.getElementById('pi-desc').textContent = data.desc;
+            document.getElementById('pi-output').textContent = data.output;
+            document.getElementById('pi-cadence').textContent = data.cadence;
+        }
+
+        // Pre-select Service Needed in B2B Form & Scroll to Consultation Section
+        function selectServiceForConsultation(serviceName) {
+            const serviceSelect = document.getElementById('b2b-service');
+            const form = document.getElementById('b2b-consultation-form');
+            const confirmState = document.getElementById('b2b-confirmation-state');
+            const section = document.getElementById('consultation');
+
+            if (serviceSelect) {
+                serviceSelect.value = serviceName;
+            }
+            if (confirmState && !confirmState.classList.contains('hidden')) {
+                confirmState.classList.add('hidden');
+                form.classList.remove('hidden');
+            }
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function scrollToConsultation() {
+            const section = document.getElementById('consultation');
+            const form = document.getElementById('b2b-consultation-form');
+            const confirmState = document.getElementById('b2b-confirmation-state');
+
+            if (confirmState && !confirmState.classList.contains('hidden')) {
+                confirmState.classList.add('hidden');
+                form.classList.remove('hidden');
+            }
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function escapeHtml(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+    </script>
+</body>
+</html>
